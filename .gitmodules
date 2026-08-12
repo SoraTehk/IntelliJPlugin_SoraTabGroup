@@ -1,0 +1,6 @@
+[submodule "customizable_editor_tabs"]
+	path = customizable_editor_tabs
+	url = https://github.com/tktonjy/customizable_editor_tabs.git
+[submodule "intellij-tab-groups-java"]
+	path = intellij-tab-groups-java
+	url = https://github.com/diakovidis/intellij-tab-groups-java.git
