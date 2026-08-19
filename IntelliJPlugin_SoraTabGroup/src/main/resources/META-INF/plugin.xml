@@ -1,0 +1,25 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <id>dev.soratehk.soratabgroup</id>
+    <name>Sora Tab Group</name>
+    <vendor>SoraTehk</vendor>
+
+    <description><![CDATA[
+        <p>Sort editor tabs into named groups using configurable rules.</p>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <resource-bundle>messages.SoraTabGroupBundle</resource-bundle>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <notificationGroup id="Sora Tab Group" displayType="BALLOON"/>
+    </extensions>
+
+    <actions>
+        <action id="SoraTabGroup.DebugEditorTabs"
+                class="dev.soratehk.soratabgroup.action.DebugEditorTabsAction">
+            <add-to-group group-id="EditorTabPopupMenu" anchor="first"/>
+        </action>
+    </actions>
+</idea-plugin>
